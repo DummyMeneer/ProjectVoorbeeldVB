@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Class app</string>
+    <string name="menu_buttons">Knoppen</string>
+    <string name="menu_settings">Instellingen</string>
+    <string name="button_label">Knop</string>
+    <string name="setting_one">Zet kwantum flux aan</string>
+    <string name="setting_two">Laat hyper modus toe</string>
+    <string name="setting_three">inverteer realiteit</string>
+    <string name="setting_back">Terug</string>
+    <string name="settings_search">Nutteloze invulling</string>
+</resources>

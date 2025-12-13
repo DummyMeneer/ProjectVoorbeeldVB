@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/clockText"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp">
+
+
+        <Button
+            android:id="@+id/btnButtons"
+            android:text="@string/menu_buttons"
+            android:layout_height="100dp"
+            android:layout_width="100dp"/>
+
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:text="@string/menu_settings"
+            android:layout_height="100dp"
+            android:layout_width="100dp"/>
+    </LinearLayout>
+
+
+    <TextView
+        android:text="ADVERTISEMENT"
+        android:gravity="center"
+        android:background="#CCCCCC"
+        android:layout_width="match_parent"
+        android:layout_height="60dp" />
+
+
+</LinearLayout>
